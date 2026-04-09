@@ -108,6 +108,7 @@ public class MenuMain {
         }
 
         sc.close();
+        //Hace un selecionar por mediante numeros para continuar
     }
 
     private static Producto leerProducto(Scanner sc, boolean pedirId) {
@@ -124,6 +125,7 @@ public class MenuMain {
         float precio = Float.parseFloat(sc.nextLine());
 
         return new Producto(id, nombre, cantidad, precio, cantidad * precio);
+        //Aqui el usuario crea el producto
     }
 
     private static boolean exists(Datatxt data, int id) throws IOException {
@@ -131,6 +133,7 @@ public class MenuMain {
         for (Producto p : productos) {
             if (p.getId() == id) {
                 return true;
+
             }
         }
         return false;
@@ -141,6 +144,7 @@ public class MenuMain {
         for (Producto p : productos) {
             if (p.getId() == id) {
                 return p;
+                //Buscador medianteID
             }
         }
         return null;
@@ -150,6 +154,7 @@ public class MenuMain {
         return String.format("ID=%d, Nombre=%s, Cantidad=%d, Precio=%.2f, Total=%.2f",
                 p.getId(), p.getNombre(), p.getCantidad(), p.getPrecio(), p.getPrecioTotal());
     }
+    //Formato General
     }
     //Main generado por IA usando el resto del codigo como base    
 
